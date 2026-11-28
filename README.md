@@ -1,7 +1,9 @@
 # Análise de Salários do RH com SQL e Python
 
 **Aluno:** Édino Cardoso
+
 **Turma:** T4
+
 **Disciplina:** Visualização de Dados e Business Intelligence, Módulo 1, Semana 13 (Projeto Avaliativo)
 
 **Vídeo de apresentação:** (colar o link do vídeo aqui)
